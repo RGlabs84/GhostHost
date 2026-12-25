@@ -40,8 +40,8 @@ line that says the world is saved.
 | **Several machines as one** | Move a server from one to the other. Players keep the same address: one machine passes them on to where the server runs now |
 | **Files** | Network folders for Windows and Linux, also straight into a server's own settings and worlds |
 | **From outside** | A built-in VPN (WireGuard). Nothing else has to be open but the games themselves |
-| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. AMD graphics cards for AI work (Intel and NVIDIA cards are only detected so far) |
-| **Power cuts** | One machine watches over another and switches it on again over the network |
+| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. Graphics cards for AI work, each kept for one program |
+| **Power cuts and cables** | One machine watches over another and switches it on again over the network. Two network cables stand in for each other |
 
 ![One game server in the app](images/server.png)
 
@@ -82,8 +82,8 @@ Then just say it: *"Put my Valheim server on the box in the cellar and back it u
 
 **The stick is erased, and so is the disk you install GhostHost on. Start it only on a PC whose disks hold nothing you need.**
 
-**You need:** a 64-bit PC (2009 or newer) that starts with UEFI, with Secure Boot off · a network cable · 4 GB of memory or more · a USB stick of 4 GB or more · a Linux
-computer to control it from. A current Windows app is not out yet.
+**You need:** a 64-bit PC (about 2009 or newer) that starts with UEFI, with Secure Boot off · a network cable · 4 GB of memory or more · a USB stick of 4 GB or more · a
+computer with a current Linux to control it from (glibc 2.44 or newer, as in Arch and its relatives).
 
 1. Download `ghosthost-usb.img`, `GhostHost-Linux-x64-<version>.tar.zst` and `SHA256SUMS`, and check them: `sha256sum -c SHA256SUMS`
 2. Unpack the archive and run `./install.sh`. It installs the app, the widget and `ghost-ctl` for you alone, without root.
@@ -95,12 +95,25 @@ computer to control it from. A current Windows app is not out yet.
 
 `ghost-ctl --help` lists everything else.
 
-## Honest limits
+## Tested on
 
-- GhostHost is young, and has run on few kinds of hardware so far. Keep a copy of your worlds somewhere else too.
-- Wi-Fi does not work yet: it needs a cable.
-- Moving a server to another machine with one command, two network cables as a safety line, and waking a machine when a player knocks are tested in virtual machines or on the
-  bench, and not yet in daily use.
+GhostHost is made for any 64-bit PC with UEFI. This is what it has really run on so far:
+
+| | |
+|---|---|
+| **Boards and processors** | ASRock J4105M (Intel Celeron J4105) · ASUS TUF GAMING B650E-PLUS WIFI (AMD Ryzen 5 7600X) · virtual machines (KVM) |
+| **Graphics cards** | AMD Instinct MI25 · AMD BC-160. The drivers for Intel cards, and for NVIDIA from the GTX 16 and RTX 20 series on, are in the image |
+| **Drives** | NVMe SSD · SATA SSD · SATA hard disk · USB stick |
+| **Network** | cable up to 2.5 Gb/s, and two cables as a safety line |
+| **Servers** | Valheim with crossplay · Valheim with 72 mods and six million objects · websites · a Discord bot · an AI service |
+| **Controlled from** | an Arch-based Linux |
+| **In virtual machines** | moving a server to another machine with one command · switching a machine on when a player knocks |
+
+**It runs on something that is not in this list? [Tell us](https://github.com/RGlabs84/GhostHost/issues), and it goes in.**
+
+## Good to know
+
+- Keep a copy of your worlds somewhere else too, as with every server.
 - The key on your computer opens your machines. Keep it safe: `~/.config/ghosthost/`.
 - Never send port 7780 from the internet to a GhostHost machine. For access from outside there is the VPN.
 - **Do not use version 0.1.0.** It sent its key over your network unencrypted. Fixed since 0.1.14.
