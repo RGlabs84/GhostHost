@@ -34,13 +34,13 @@ line that says the world is saved.
 
 | | |
 |---|---|
-| **Game servers** | Valheim is proven every day, with 72 mods and a world of six million objects. Player counts, restarts when empty, bans, logs, the processor cores each one may use |
+| **Game servers** | Valheim runs on it with real players: one server with 72 mods and a world of six million objects, one with crossplay. Player counts, restarts when empty, bans, logs, the processor cores each one may use |
 | **Backups** | On a schedule, after saves, after every stop and before every change. Older saves are tidied away. Putting one back is one command |
 | **Websites and tools** | Most programs made for Linux, and anything in Python or Node.js. Secrets lie in a vault and never in a settings file |
 | **Several machines as one** | Move a server from one to the other. Players keep the same address: one machine passes them on to where the server runs now |
 | **Files** | Network folders for Windows and Linux, also straight into a server's own settings and worlds |
 | **From outside** | A built-in VPN (WireGuard). Nothing else has to be open but the games themselves |
-| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. AMD and Intel graphics cards for AI work |
+| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. AMD graphics cards for AI work (Intel and NVIDIA cards are only detected so far) |
 | **Power cuts** | One machine watches over another and switches it on again over the network |
 
 ![One game server in the app](images/server.png)
@@ -80,7 +80,7 @@ Then just say it: *"Put my Valheim server on the box in the cellar and back it u
 
 ## First start
 
-**The stick is erased, and so is the disk you install GhostHost on.**
+**The stick is erased, and so is the disk you install GhostHost on. Start it only on a PC whose disks hold nothing you need.**
 
 **You need:** a 64-bit PC (2009 or newer) that starts with UEFI, with Secure Boot off · a network cable · 4 GB of memory or more · a USB stick of 4 GB or more · a Linux
 computer to control it from. A current Windows app is not out yet.
@@ -98,6 +98,9 @@ computer to control it from. A current Windows app is not out yet.
 ## Honest limits
 
 - GhostHost is young, and has run on few kinds of hardware so far. Keep a copy of your worlds somewhere else too.
+- Wi-Fi does not work yet: it needs a cable.
+- Moving a server to another machine with one command, two network cables as a safety line, and waking a machine when a player knocks are tested in virtual machines or on the
+  bench, and not yet in daily use.
 - The key on your computer opens your machines. Keep it safe: `~/.config/ghosthost/`.
 - Never send port 7780 from the internet to a GhostHost machine. For access from outside there is the VPN.
 - **Do not use version 0.1.0.** It sent its key over your network unencrypted. Fixed since 0.1.14.
