@@ -1,0 +1,19 @@
+GhostHost Free Use Licence, version 1.0
+Copyright (C) 2026 Ross Gilson / RGlabs. All rights reserved except as granted here.
+
+"GhostHost" means the programs, disk images and documents that Ross Gilson / RGlabs publishes under that name with this licence.
+
+1. You may download, install and use GhostHost free of charge, at home or in a business, on as many machines as you like.
+2. You may pass on unchanged copies of a published release, free of charge, together with this licence.
+3. You may not, without written permission: sell GhostHost or charge for access to it as a product; publish changed versions of it; or
+   remove its copyright notices. Running paid services of your own on machines that use GhostHost (a game server, a website) is allowed.
+4. The source code of GhostHost is not part of what you get, and this licence gives no right to it.
+5. What you make and run with GhostHost (your worlds, files, settings, servers) is yours.
+6. GhostHost contains and is delivered with programs and libraries of others, such as the Linux kernel. They stay under their own licences,
+   listed in THIRD-PARTY.md and THIRD-PARTY-LICENSES.txt. Nothing here takes away a right those licences give you. That includes the right
+   to change a library that is under such a licence and to look into how GhostHost works with it, where that licence says so.
+7. This licence ends for you if you break it. It comes back when you stop doing so within 30 days of learning of it.
+8. GHOSTHOST IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. As far as the law allows, Ross Gilson / RGlabs is not liable for damage that
+   comes from its use, lost data included. Installing GhostHost on a disk ERASES that disk. Keep backups.
+
+Version 0.1.0 of GhostHost was published under the GNU AGPL v3. Copies of it keep that licence.
