@@ -6,5 +6,5 @@ Say which version, what you did and what happened. We answer as soon as we can a
 
 | Version | Safe to use |
 |---|---|
-| 0.1.21 and newer | yes |
+| 0.1.21 and newer | yes. Newest: 0.1.23 |
 | 0.1.0 | **no:** its key goes over the network unencrypted |

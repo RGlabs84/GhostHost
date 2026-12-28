@@ -34,13 +34,13 @@ line that says the world is saved.
 
 | | |
 |---|---|
-| **Game servers** | Valheim runs on it with real players: one server with 72 mods and a world of six million objects, one with crossplay. Player counts, restarts when empty, bans, logs, the processor cores each one may use |
+| **Game servers** | Valheim runs on it with real players: one server with 72 mods and a world of six million objects, one with crossplay. Player counts, restarts when empty, bans, logs, the processor cores each one may use, or a pair of cores for itself while people play |
 | **Backups** | On a schedule, after saves, after every stop and before every change. Older saves are tidied away. Putting one back is one command |
 | **Websites and tools** | Most programs made for Linux, and anything in Python or Node.js. Secrets lie in a vault and never in a settings file |
 | **Several machines as one** | Move a server from one to the other. Players keep the same address: one machine passes them on to where the server runs now |
 | **Files** | Network folders for Windows and Linux, also straight into a server's own settings and worlds |
 | **From outside** | A built-in VPN (WireGuard). Nothing else has to be open but the games themselves |
-| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. Graphics cards for AI work, each kept for one program |
+| **Hardware** | Fans that follow the graphics cards, disk health, temperatures, processor power. Graphics cards for AI work: each kept for one program, with its own limits, and it says why it is slow |
 | **Power cuts and cables** | One machine watches over another and switches it on again over the network. Two network cables stand in for each other |
 
 ![One game server in the app](images/server.png)
@@ -65,12 +65,12 @@ Then just say it: *"Put my Valheim server on the box in the cellar and back it u
 
 | | |
 |---|---|
-| Off the network during an update | **35 seconds** on a small Celeron with 16 programs, **56** on a Ryzen 7600X with two game servers |
+| Off the network during an update | **34 seconds** on a small Celeron with 17 programs, **53** on a Ryzen 7600X with three game servers |
 | Start-up in a virtual machine | **16 seconds** |
 | Called over the network, from fully off to answering | **66 seconds** |
-| Automatic tests every version has to pass | **620**, and whole start-ups in virtual machines |
-| Commands that work without your key | **2 of 70**: "are you there", and the question machines ask to recognise each other |
-| Known security holes in the libraries inside | **0** (25 December 2026) |
+| Automatic tests every version has to pass | **641**, and whole start-ups in virtual machines |
+| Commands that work without your key | **2 of 73**: "are you there", and the question machines ask to recognise each other |
+| Known security holes in the libraries inside that can be reached | **0** (28 December 2026) |
 
 ## Safe by default
 

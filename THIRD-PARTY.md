@@ -1,4 +1,4 @@
-# Programs of others in GhostHost 0.1.21
+# Programs of others in GhostHost 0.1.23
 
 They are free software and come unchanged, each under its own licence. GhostHost's own licence does not reach them.
 
@@ -7,7 +7,7 @@ They are free software and come unchanged, each under its own licence. GhostHost
 You have a right to the source of the parts under the GPL and LGPL (the Linux kernel, bash, busybox, glibc, ksmbd-tools and others). It is here, in exactly
 the versions listed below:
 
-- **Linux kernel:** Arch Linux package `linux` 7.3.10.arch1-1: <https://gitlab.archlinux.org/archlinux/packaging/packages/linux>, and <https://www.kernel.org>
+- **Linux kernel:** Arch Linux package `linux` 7.3.11.arch1-2: <https://gitlab.archlinux.org/archlinux/packaging/packages/linux>, and <https://www.kernel.org>
 - **Debian packages:** <https://snapshot.debian.org>
 - **Alpine packages:** <https://gitlab.alpinelinux.org/alpine/aports>, and <https://distfiles.alpinelinux.org>
 

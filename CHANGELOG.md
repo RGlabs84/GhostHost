@@ -1,5 +1,28 @@
 # What is new
 
+## 0.1.23
+
+**Graphics cards**
+
+- Every card by itself, in the app, in the widget and in `ghost-ctl gpus <node>`: load, the clock of the core and of the memory, temperatures, power against its limit, memory in
+  use.
+- **Why a card is slow, and since when:** at its power limit, warm, resting, held down because it got too hot, a fan that is not right. With the averages of the last minute.
+- **To try: a power limit that follows the heat,** for passive cards (AMD Instinct MI25): full power while a card is cool, less as it warms up. Off until you ask for it
+  (`ghost-ctl gpus <node> set all ramp on`), because it is not finished: at 165 W our own two cards still got warm enough to take a rest.
+- Limits for one card, in force within a second and kept: `ghost-ctl gpus <node> set <n> watts 130`. The power limit also for AMD cards with a fan of their own.
+- A card that got too hot can be freed once it has cooled, without a restart. A card that hangs or rests raises an alarm.
+- A program on the machine can read the cards' numbers from a file, for a status page for example. Read only, without a key and without the network.
+
+**Game servers**
+
+- **Super Core:** while somebody plays, a server can have processor cores for itself: its busiest thread alone on the first, everything else of it on the core beside it. Five minutes
+  after the last player they are given back. Off until you ask for it: `ghost-ctl supercore <node> add <server> 2`. **New:** tested by itself, not yet on a long evening with players.
+
+**Safer**
+
+- A library of the widget, which talks to the desktop, had a hole (a program on your computer could cut the widget off from the desktop). Fixed.
+- Linux kernel 7.3.11.
+
 ## 0.1.21
 
 The first public version since 0.1.0. Nearly everything is new or rebuilt.

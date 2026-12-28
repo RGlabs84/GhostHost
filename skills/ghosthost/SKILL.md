@@ -96,6 +96,18 @@ ghost-ctl unit <node> put <unit> <kept folder> <local folder>   # send files int
 ghost-ctl unit <node> move <unit> <other node>          # stops it, copies, compares every file, starts it there
 ```
 
+## Graphics cards and cores
+
+```sh
+ghost-ctl gpus <node>                                   # each card: clocks, heat, power, who has it, and why it is slow ("HELD BACK")
+ghost-ctl gpus <node> set <n|all> watts 130             # the most it may draw; "usual" takes it back
+ghost-ctl gpus <node> free <n>                          # a passive card that got too hot, once it has cooled
+ghost-ctl supercore <node> add <server> 2               # two cores for this game server alone while people play. Take back: supercore <node> remove <server>
+```
+
+`gpus <node> try ...` is for measuring on passive cards and ends with the next restart. **Never try a lower voltage (`mem-mv`) without asking the owner, and never while somebody
+plays:** too low a voltage hangs the card, and only a restart of the whole node brings it back.
+
 ## Update a node
 
 ```sh
